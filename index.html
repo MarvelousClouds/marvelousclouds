@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marvelous Clouds</title>
+  <style>
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+      font-family: 'Georgia', serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+
+    /* ── Cloud SVG layer ── */
+    .clouds {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.18;
+    }
+
+    /* ── Center content ── */
+    .content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2.8rem;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 7vw, 5rem);
+      font-weight: 300;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #fff;
+    }
+
+    .enter-link {
+      display: inline-block;
+      font-family: 'Georgia', serif;
+      font-size: clamp(0.75rem, 2vw, 1rem);
+      letter-spacing: 0.45em;
+      text-transform: lowercase;
+      color: rgba(255, 255, 255, 0.55);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+      padding-bottom: 2px;
+      transition: color 0.4s ease, border-color 0.4s ease;
+    }
+
+    .enter-link:hover,
+    .enter-link:focus {
+      color: rgba(255, 255, 255, 0.95);
+      border-color: rgba(255, 255, 255, 0.6);
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Minimal cloud outlines -->
+  <svg class="clouds" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice"
+       xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+    <!-- Cloud 1 — upper left -->
+    <path d="M 80 260
+             C 80 230, 108 210, 138 218
+             C 145 196, 168 180, 196 186
+             C 204 162, 230 148, 258 158
+             C 274 142, 300 138, 322 152
+             C 346 138, 374 144, 388 164
+             C 412 160, 432 176, 432 200
+             C 450 206, 462 224, 454 244
+             C 460 256, 454 274, 438 280
+             L 100 280
+             C 84 274, 76 268, 80 260 Z"
+          fill="none" stroke="#fff" stroke-width="0.8"/>
+
+    <!-- Cloud 2 — upper right, larger -->
+    <path d="M 980 140
+             C 980 108, 1012 86, 1048 94
+             C 1058 68, 1088 50, 1122 58
+             C 1132 32, 1164 16, 1198 28
+             C 1218 10, 1250 6, 1276 22
+             C 1306 6, 1340 14, 1356 38
+             C 1386 34, 1410 54, 1410 82
+             C 1432 90, 1448 112, 1438 136
+             C 1446 150, 1438 172, 1420 178
+             L 1004 178
+             C 984 170, 974 158, 980 140 Z"
+          fill="none" stroke="#fff" stroke-width="0.8"/>
+
+    <!-- Cloud 3 — lower right -->
+    <path d="M 1100 680
+             C 1100 656, 1124 638, 1152 644
+             C 1160 622, 1182 608, 1208 614
+             C 1216 592, 1240 578, 1264 588
+             C 1278 574, 1300 570, 1320 582
+             C 1342 570, 1366 576, 1378 594
+             C 1398 590, 1416 604, 1416 626
+             C 1430 632, 1442 648, 1434 664
+             C 1440 674, 1434 690, 1420 696
+             L 1120 696
+             C 1106 690, 1098 686, 1100 680 Z"
+          fill="none" stroke="#fff" stroke-width="0.8"/>
+
+    <!-- Cloud 4 — lower left, wispy -->
+    <path d="M -20 740
+             C -20 712, 10 692, 44 700
+             C 52 674, 78 658, 108 666
+             C 118 640, 148 624, 178 636
+             C 196 618, 224 614, 248 630
+             C 276 614, 308 622, 322 644
+             C 348 640, 370 658, 368 682
+             C 384 690, 396 708, 388 726
+             C 394 738, 386 756, 370 762
+             L 4 762
+             C -14 756, -24 750, -20 740 Z"
+          fill="none" stroke="#fff" stroke-width="0.8"/>
+
+  </svg>
+
+  <div class="content">
+    <h1>Marvelous Clouds</h1>
+    <a class="enter-link" href="gallery.html">enter</a>
+  </div>
+
+</body>
+</html>
